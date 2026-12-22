@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Batuhan 👋
 
-<!--
-**batudexe/batudexe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical-Electronics Engineering student at Fırat University.
+I make mobile games as **BATO Games Studio**.
 
-Here are some ideas to get you started:
+### 🎮 Games
+- **Cats vs Carbs: Yemek İsyanı**: cozy tower defense with 20 levels, 4 worlds and boss battles → [Google Play](https://play.google.com/store/apps/details?id=com.catsvscarbs.yemekisyani)
+- **Lazer Balon**: color-matching arcade game, no ads, works offline (in closed testing)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech
+C · HTML · JavaScript · Capacitor
+
+### 🌱 Currently learning
+Pointers and recursion in C
